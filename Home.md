@@ -1,7 +1,7 @@
-Eduplayer is an activity module for Moodle 2.x used for playback of video and audio files.
+Eduplayer is an activity module for Moodle 2.x and Moodle 3.x (branch Moodle 3.x) used for playback of video and audio files.
 
 ## Install
-See official Moodle docs [installing plugins](http://docs.moodle.org/24/en/Installing_plugins#Installation)
+See official Moodle docs [installing plugins](http://docs.moodle.org/32/en/Installing_plugins#Installation)
 
 ##Features
 Can provide multimedia file or url file from different sources such as youtube or vimeo or even raw file.
